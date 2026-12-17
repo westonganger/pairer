@@ -1,5 +1,3 @@
-require_dependency "pairer/application_controller"
-
 module Pairer
   class BoardsController < ApplicationController
     before_action do
